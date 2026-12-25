@@ -2,7 +2,7 @@ from dataclasses import asdict
 from datetime import datetime
 import time
 from docx.shared import Cm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 
 import git
 
